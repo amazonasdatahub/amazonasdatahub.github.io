@@ -16,7 +16,7 @@
     "write-heading-ids": "docusaurus write-heading-ids",
     "typecheck": "tsc",
     "sync-translation": "node scripts/sync-translation.mjs",
-    "build": "yarn sync-translation && docusaurus build"
+    "build": "npm run sync-translation && docusaurus build"
   },
   "dependencies": {
     "@docusaurus/core": "3.0.1",
@@ -54,6 +54,5 @@
   },
   "engines": {
     "node": "22.x"
-  },
-  "packageManager": "yarn@4.18.1"
+  }
 }
