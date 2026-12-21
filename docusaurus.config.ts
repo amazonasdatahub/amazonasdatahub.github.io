@@ -19,7 +19,7 @@ const config: Config = {
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
-  organizationName: "onelsoncarvalho", // Usually your GitHub org/user name.
+  organizationName: "amazonasdatahub", // Usually your GitHub org/user name.
   projectName: "amazonasdatahubsite", // Usually your repo name.
 
   onBrokenLinks: "throw",
@@ -115,11 +115,11 @@ const config: Config = {
           items: [
             {
               label: "Documentação em R",
-              href: "https://onelsoncarvalho.github.io/amazonasdatahub",
+              href: "https://amazonasdatahub.github.io/amazonasdatahub",
             },
             {
               label: "Documentação em Python",
-              href: "https://onelsoncarvalho.github.io/amazonasdatahubpy",
+              href: "https://amazonasdatahub.github.io/amazonasdatahubpy",
             },
           ],
         },
@@ -150,7 +150,7 @@ const config: Config = {
         //  position: "right",
         //},
         {
-          href: "https://github.com/onelsoncarvalho/amazonasdatahub",
+          href: "https://github.com/amazonasdatahub/amazonasdatahub",
           label: "GitHub",
           position: "right",
         },
