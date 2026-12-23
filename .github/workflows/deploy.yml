@@ -23,6 +23,7 @@ concurrency:
 env:
   # Hosted GitHub runners have 7 GB of memory available, let's use 6 GB
   NODE_OPTIONS: --max-old-space-size=6144
+
 jobs:
   deploy:
     environment:
@@ -32,26 +33,27 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 18.x
-      - name: Enable Corepack
-        run: corepack enable
-      - name: Activate Yarn 4.18.1
-        run: corepack prepare yarn@4.18.1 --activate
-      - name: Verify Yarn version
-        run: yarn --version
+          node-version: 22.x
+          cache: npm
+
       - name: Install dependencies
-        run: yarn install --immutable
+        run: npm ci
+
       - name: Build
-        run: yarn build
+        run: npm run build
+
       - name: Setup Pages
         uses: actions/configure-pages@v5
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
           path: build
+
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
