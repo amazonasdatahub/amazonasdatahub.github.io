@@ -23,4 +23,4 @@ Caso não tenha instalado o `amazonasdatahub`, veja a documentação das versõe
 
 ## Citação
 
-- CARVALHO, Nelson Geraldo Aquino de. Amazonas DataHub: Integrando Dados, Pesquisa e Ensino. Orientador: Prof. Dr. Leonardo Brandão Freitas do Nascimento. Iniciação Científica - Departamento de Estatística, Instituto de Ciências Exatas, Universidade Federal do Amazonas, Amazonas, 2024-2026. Disponível em: <https://onelsoncarvalho.github.io/amazonasdatahubsite>.
+- CARVALHO, Nelson Geraldo Aquino de. Amazonas DataHub: Integrando Dados, Pesquisa e Ensino. Orientador: Prof. Dr. Leonardo Brandão Freitas do Nascimento. Iniciação Científica - Departamento de Estatística, Instituto de Ciências Exatas, Universidade Federal do Amazonas, Amazonas, 2024-2026. Disponível em: <https://amazonasdatahub.github.io/>.
